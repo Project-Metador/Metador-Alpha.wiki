@@ -6,8 +6,6 @@ By default their are 2 static file servers running on localhost, ports 8080 and 
 
 The Server-Sent Events listens on localhost, port 8081.
 
-There are 
-
 **Window Z Order Request**
 
 Metador-Alpha can control the application window position in the display layer stack by passing a request command from _node_ to the _metactrl_ utility.
