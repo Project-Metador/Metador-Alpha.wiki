@@ -1,5 +1,3 @@
-## Metador TCP Communication Socket
-
 Directly after the initial application launch, _node_ and _metactrl_ will connect with one another and validate that this is the first time they are communicating with each other by sending an acknowledgement tag to the other party.
 
 **Acknowledgement Tags**
