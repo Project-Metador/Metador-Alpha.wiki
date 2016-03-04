@@ -1,6 +1,6 @@
 **Static File Servers**
 
-By default their are 2 static file servers running on localhost, ports 8080 and 8081.
+By default there are 2 static file servers running on localhost, ports 8080 and 8081.
 
 **SSE**
 
