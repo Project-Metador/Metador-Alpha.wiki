@@ -21,11 +21,11 @@ Upon acknowledgement _node_ will send a request to _metactrl_ for the applicatio
 
 **Example:**
 
-Request: 
+Request 
 
     <MNSCRQ>Get-Window-Handles</MNSCRQ>
 
-Reply:
+Reply
 
     <MCSR>
         <window-handles>
