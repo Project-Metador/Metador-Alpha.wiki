@@ -14,6 +14,10 @@ The command is delimited using two ":" characters comprised of:
 
     <command>:<window handle>:<z order>
 
+**metactrl TCP Socket**
+
+The _node_ server uses the metactrl.exe utility file to control the properties of the application windows under it's control.  It listens on localhost, port 8090.
+
 Request Syntax: 
     
     <MNSCRQ>Set-Window-Z-Order:<window handle>:bottom</MNSCRQ>
