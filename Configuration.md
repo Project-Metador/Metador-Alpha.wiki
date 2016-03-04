@@ -8,6 +8,23 @@ If you do not have information for a particular XML element, fill it with the va
 
     metador.exe --xml-file default.xml
 
+**XML Elements Definition**
+
+**node-server**: The node TCP socket information used to communicate with metactrl.exe.
+* **address**: Node server IP address.
+* **port**: Node server port number.
+
+**window**: The application window Metador-Alpha will control.
+* **id**: Unique window id value.
+* **z**: Value indicator used for window stack placement. -1 = foreground, 0 = background.
+* **title**: Window title.
+* **application**: Application file location.
+* **source**: Web browser content source file.
+* **top**: Window position, top.
+* **left**: Window position, left.
+* **height**: Window dimension, height.
+* **width**: Window dimension, width.
+
 **Example Configuration XML File**
 
     <?xml version="1.0" encoding="utf-8"?>
