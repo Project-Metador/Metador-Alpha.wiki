@@ -19,7 +19,7 @@ Upon acknowledgement _node_ will send a request to _metactrl_ for the applicatio
     <MNSCR>...</MNSCR>  Metador Node Server Control Reply
     <MCSR>...</MCSR>    Metador Control Server Reply
 
-**Example:
+**Example:**
 
 Request: 
 
