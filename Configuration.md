@@ -2,6 +2,8 @@ The metactrl.exe utility must have an XML based configuration passed to it as a 
 
 The _default.xml_ file contains two web browser applications but it's not limited to that type of application.  You can add one or more applications to the configuration for _Metador-Alpha_ to control.  The number of applications you can include is limited to 10.
 
+If you do not have information for a particular XML element, fill it with the value of "0".
+
 **Example Command-line Syntax**
 
     metador.exe --xml-file default.xml
