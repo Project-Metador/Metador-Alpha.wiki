@@ -1,5 +1,7 @@
 The metactrl.exe utility must have an XML based configuration passed to it as a command-line argument in order to launch the windows it will have control over.  The default configuration file is located at _"Local\Scenes\Default\Config\default.xml"_.  All configuration files must reside in the _"Local\Scenes\Default\Config"_ folder.
 
+The _default.xml_ file contains two web browser applications but it's not limited to that type of application.  You can add one or more applications to the configuration for _Metador-Alpha_ to control.  The number of applications you can include is limited to 10.
+
 **Example Command-line Syntax**
 
     metador.exe --xml-file default.xml
