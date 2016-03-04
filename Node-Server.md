@@ -6,6 +6,10 @@ By default there are 2 static file servers running on localhost, ports 8080 and 
 
 The Server-Sent Events listens on localhost, port 8081.
 
+**TCP Control Socket**
+
+The _node_ server uses the metactrl.exe utility file to control the properties of the application windows under it's control.  It listens on localhost, port 8090.
+
 **Window Z Order Request**
 
 Metador-Alpha can control the application window position in the display layer stack by passing a request command from _node_ to the _metactrl_ utility.
@@ -13,10 +17,6 @@ Metador-Alpha can control the application window position in the display layer s
 The command is delimited using two ":" characters comprised of:
 
     <command>:<window handle>:<z order>
-
-**TCP Control Socket**
-
-The _node_ server uses the metactrl.exe utility file to control the properties of the application windows under it's control.  It listens on localhost, port 8090.
 
 Request Syntax: 
     
