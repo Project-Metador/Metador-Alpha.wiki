@@ -5,7 +5,7 @@ Directly after the initial application launch, _node_ and _metactrl_ will connec
     <MNSA1> Metador Node Server Acknowledgement
     <MCSA1> Metador Control Server Acknowledgement
 
-Upon acknowledgement, _node_ will send a request to _metactrl_ for the application window handles.  These are the window applications listed in the _"Local\Scenes\Default\Config\default.xml"_ file.  The request and reply data is wrapped in their own identification open and close tags.
+Upon acknowledgement, _node_ will send a request to _metactrl_ for the application window handles.  These are the window applications listed in the _"Local\Scenes\Default\Config\default.xml"_ file.  The request and reply data is wrapped in their own identifying open and close tags.
 
 **Request Tags**
 
