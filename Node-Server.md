@@ -18,7 +18,7 @@ The command is delimited using two ":" characters comprised of:
 
     <command>:<window handle>:<z order>
 
-Request Syntax: 
+Request Syntax Example: 
     
     <MNSCRQ>Set-Window-Z-Order:<window handle>:bottom</MNSCRQ>
 
